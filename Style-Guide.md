@@ -14,6 +14,8 @@ Index.php
 newStyles.css
 api/get-Classes.php
 ```
+
+# PHP
 ## Variables
 Variables should all use camelCase, except in the case of constant or static variables, which should use all UPPER_CASE.
 
