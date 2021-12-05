@@ -37,7 +37,13 @@ an opening tag on a new line, by itself,with an empty line following it. Code sh
 Inside an HTML block, PHP code may be required in order to print a variable or use it in HTML tags. 
 
 ```PHP
-<h1><?php echo $variable; ?>
+<h1><?php echo $variable; ?></h1>
+```
+
+While this is okay, wherever possible, the shortcut 
+
+```PHP
+<h1><?= $variable; ?></h1>
 ```
 
 ## Variables
