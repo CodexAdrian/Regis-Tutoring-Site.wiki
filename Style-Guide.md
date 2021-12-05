@@ -21,7 +21,7 @@ api/get-Classes.php
 
 PHP code should be formatted in the following way:
 
-an opening tag on a new line, by itself,with an empty line following it. Code should be ended with an empty line, a comment marking End of File or EOF and a trailing empty line. 
+an opening tag on a new line, by itself,with an empty line following it. Code should be ended with an empty line, a comment marking End of File or EOF and a trailing empty line. There should not be a closing tag 
 
 ```PHP
 <?php
@@ -31,6 +31,13 @@ an opening tag on a new line, by itself,with an empty line following it. Code sh
 //EOF
 
 ```
+
+## Quick Tags
+
+Inside an HTML block, PHP code may be required in order to print a variable or use it in HTML tags. 
+
+```PHP
+<h1><?php echo $variable; ?>
 
 ## Variables
 Variables should all use camelCase, except in the case of constant or static variables, which should use all UPPER_CASE.
