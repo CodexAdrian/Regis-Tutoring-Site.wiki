@@ -39,5 +39,5 @@ $INT = 3;
 // Non-static variable is all capitalized
 
 $new-int = 3;
-// Second word is used 
+// Naming does not follow camelCase conventions
 ```
