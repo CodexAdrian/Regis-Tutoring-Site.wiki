@@ -16,6 +16,22 @@ api/get-Classes.php
 ```
 
 # PHP
+
+## Skeleton
+
+PHP code should be formatted in the following way:
+
+an opening tag on a new line, by itself,with an empty line following it. Code should be ended with an empty line, a comment marking End of File or EOF and a trailing empty line. 
+
+```PHP
+<?php
+
+//code
+
+//EOF
+
+```
+
 ## Variables
 Variables should all use camelCase, except in the case of constant or static variables, which should use all UPPER_CASE.
 
