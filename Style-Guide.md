@@ -32,7 +32,7 @@ an opening tag on a new line, by itself,with an empty line following it. Code sh
 
 ```
 
-## Quick Tags
+## Short Echo Tags
 
 Inside an HTML block, PHP code may be required in order to print a variable or use it in HTML tags. 
 
