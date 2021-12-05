@@ -32,6 +32,7 @@ SELECT * FROM table WHERE id = 4; #bad
 
 ## Skeleton
 
+### Pure PHP
 PHP code should be formatted in the following way:
 
 an opening tag on a new line, by itself,with an empty line following it. Code should be ended with an empty line, a comment marking End of File or EOF and a trailing empty line. There should not be a closing tag 
@@ -39,12 +40,20 @@ an opening tag on a new line, by itself,with an empty line following it. Code sh
 ```PHP
 <?php
 
-//code
+$int 1 = 0; //code
 
 //EOF
  
 ```
 
+###Embedded PHP
+
+```PHP
+<?php
+
+$int = 1; //code
+
+?>
 ## Short Echo Tags
 
 Inside an HTML block, PHP code may be required in order to print a variable or use it in HTML tags. 
