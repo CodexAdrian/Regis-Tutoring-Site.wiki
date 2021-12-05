@@ -71,6 +71,17 @@ While this is okay, wherever possible, `<?=` should be used over `<?php echo`
 <h1><?= $variable; ?></h1>
 ```
 
+It is always preferential to use `<a><?= $name ?></a>` over echoing html code like so
+
+```
+<?php
+
+echo "<a>$name</a>"
+
+//EOF
+
+```
+
 ## Variables
 Variables should all use camelCase, except in the case of constant or static variables, which should use all UPPER_CASE.
 
