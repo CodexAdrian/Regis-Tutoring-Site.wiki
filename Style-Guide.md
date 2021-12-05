@@ -14,7 +14,20 @@ Index.php
 newStyles.css
 api/get-Classes.php
 ```
+## Keywords
+Keywords across all languages should be lowercase
 
+PHP
+```PHP
+$bool = false; //good
+$bool = FALSE; //bad
+```
+MySQL
+```mySQL
+select * from table where id = 4; //good
+
+SELECT * FROM table WHERE id = 4; //bad
+```
 # PHP
 
 ## Skeleton
