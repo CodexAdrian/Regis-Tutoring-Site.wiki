@@ -19,8 +19,8 @@ Keywords across all languages should be lowercase
 
 PHP
 ```PHP
-$bool = false; //good
-$bool = FALSE; //bad
+$bool = false; #good
+$bool = FALSE; #bad
 ```
 MySQL
 ```mySQL
