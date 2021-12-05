@@ -40,7 +40,7 @@ Inside an HTML block, PHP code may be required in order to print a variable or u
 <h1><?php echo $variable; ?></h1>
 ```
 
-While this is okay, wherever possible, the shortcut 
+While this is okay, wherever possible, `<?=` should be used over `<?php echo`
 
 ```PHP
 <h1><?= $variable; ?></h1>
