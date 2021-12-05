@@ -27,3 +27,17 @@ define('RED', 'this is the color red');
 $int = 1;
 $numerousInts = [1, 2, 3];
 ```
+Bad:
+```PHP
+define('MESSAGEOFTHEDAY', 'Hello world!');
+// Variable name does not have words separated by commas
+
+define('MessageOfTheDay', 'Hello World!');
+// Variable name is not entirely capitalized
+
+$INT = 3;
+// Non-static variable is all capitalized
+
+$new-int = 3;
+// Second word is used 
+```
