@@ -46,7 +46,8 @@ $int 1 = 0; //code
  
 ```
 
-###Embedded PHP
+### Embedded PHP
+
 
 ```PHP
 <?php
@@ -54,6 +55,8 @@ $int 1 = 0; //code
 $int = 1; //code
 
 ?>
+```
+
 ## Short Echo Tags
 
 Inside an HTML block, PHP code may be required in order to print a variable or use it in HTML tags. 
