@@ -38,6 +38,7 @@ Inside an HTML block, PHP code may be required in order to print a variable or u
 
 ```PHP
 <h1><?php echo $variable; ?>
+```
 
 ## Variables
 Variables should all use camelCase, except in the case of constant or static variables, which should use all UPPER_CASE.
