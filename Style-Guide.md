@@ -42,8 +42,7 @@ an opening tag on a new line, by itself,with an empty line following it. Code sh
 //code
 
 //EOF
-
-
+ 
 ```
 
 ## Short Echo Tags
