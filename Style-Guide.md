@@ -73,7 +73,7 @@ While this is okay, wherever possible, `<?=` should be used over `<?php echo`
 
 It is always preferential to use `<a><?= $name ?></a>` over echoing html code like so
 
-```
+```PHP
 <?php
 
 echo "<a>$name</a>"
