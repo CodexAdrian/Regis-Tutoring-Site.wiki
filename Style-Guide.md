@@ -19,7 +19,8 @@ Variables should all use camelCase, except in the case of constant or static var
 
 Good:
 ```PHP
-define('RED', #FF0000);
+define('MESSAGE_OF_THE_DAY', 'Hello world!');
+define('RED', 'this is the color red');
 
 $int = 1;
 $numerousInts = [1, 2, 3];
