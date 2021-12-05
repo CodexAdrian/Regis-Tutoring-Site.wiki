@@ -76,7 +76,7 @@ It is always preferential to use `<a><?= $name ?></a>` over echoing html code li
 ```PHP
 <?php
 
-echo "<a>$name</a>"
+echo "<a>$name</a>";
 
 //EOF
 
