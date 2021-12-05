@@ -30,10 +30,10 @@ $numerousInts = [1, 2, 3];
 Bad:
 ```PHP
 define('MESSAGEOFTHEDAY', 'Hello world!');
-// Variable name does not have words separated by commas
+// Static variable name does not have words separated by commas
 
 define('MessageOfTheDay', 'Hello World!');
-// Variable name is not entirely capitalized
+// Static variable name is not entirely capitalized
 
 $INT = 3;
 // Non-static variable is all capitalized
