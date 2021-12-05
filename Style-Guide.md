@@ -76,10 +76,12 @@ It is always preferential to use `<a><?= $name ?></a>` over echoing html code li
 ```PHP
 <?php
 
+$name = "This is a name"
+
 echo "<a>$name</a>";
 
 //EOF
-
+ 
 ```
 
 ## Variables
