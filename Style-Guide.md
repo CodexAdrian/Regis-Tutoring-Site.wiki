@@ -1,4 +1,4 @@
-# Overall
+# Style Guide
 ## Files
 File names should be all lowercase, words should be separated with dashes
 
@@ -24,9 +24,9 @@ $bool = FALSE; //bad
 ```
 MySQL
 ```mySQL
-select * from table where id = 4; #good
+select * from table where id = 4; ##good
 
-SELECT * FROM table WHERE id = 4; #bad
+SELECT * FROM table WHERE id = 4; ##bad
 ```
 # PHP
 
@@ -35,7 +35,7 @@ SELECT * FROM table WHERE id = 4; #bad
 ### Pure PHP
 PHP code should be formatted in the following way:
 
-an opening tag on a new line, by itself,with an empty line following it. Code should be ended with an empty line, a comment marking End of File or EOF and a trailing empty line. There should not be a closing tag 
+an opening tag on a new line, by itself,with an empty line following it. Code should be ended with an empty line, a comment marking End of File or EOF and a trailing empty line. There should not be a closing tag
 
 ```PHP
 <?php
@@ -59,7 +59,7 @@ $int = 1; //code
 
 ## Short Echo Tags
 
-Inside an HTML block, PHP code may be required in order to print a variable or use it in HTML tags. 
+Inside an HTML block, PHP code may be required in order to print a variable or use it in HTML tags.
 
 ```PHP
 <h1><?php echo $variable; ?></h1>
@@ -76,7 +76,7 @@ It is always preferential to use `<a><?= $name ?></a>` over echoing html code li
 ```PHP
 <?php
 
-$name = "This is a name"
+$name = "This is a name";
 
 echo "<a>$name</a>";
 
