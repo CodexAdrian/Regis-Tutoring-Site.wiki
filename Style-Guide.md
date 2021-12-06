@@ -15,7 +15,7 @@ newStyles.css
 api/get-Classes.php
 ```
 ## Keywords
-Keywords across all languages should be lowercase
+Keywords across all languages should be UPPERCASE
 
 PHP
 ```PHP
