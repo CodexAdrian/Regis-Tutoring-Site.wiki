@@ -127,7 +127,8 @@ Columns should use short, singular, descriptive words.
 
 Aliases should be extremely short, never going beyond 3-4 characters. When aliasing more than 1 word beginning with the same letter, use numbers to differentiate between them. Table names with multiple words should be aliased as the initials of all the words. If a table is being used that has a first letter that is unique to that query, no number should be used in the alias. 
 ```mySQL
-SELECT first_name AS fn FROM students AS s1
-JOIN staff AS s2 ON s2.staffID = s1.staffID
-JOIN parents AS p ON p.parentID = s1.parentID;
+SELECT first_name AS fn ## first_name is fn bc its the initials of the phrase and no other table has the initials of fn.
+  FROM students AS s1 ## students is s1, bc there are 2 tables that start with S.
+JOIN staff AS s2 ON s2.staffID = s1.staffID ## staff is s2.
+JOIN parents AS p ON p.parentID = s1.parentID; ## parents is p bc there is no other table that starts with p.
 ```
