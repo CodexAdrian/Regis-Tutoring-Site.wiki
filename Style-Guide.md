@@ -121,7 +121,7 @@ Tables should use short, plural, descriptive words.
 ### Columns
 
 Columns should use short, singular, descriptive words. 
-`id` should be avoided as the name of a column wherever possible. Instead, use something more descriptive like `teacherID`. `ID` should always be fully capitalized. Table and column names should never be the same, if a table is named `teachers,` a column should never have the same name.
+`id` should be avoided as the name of a column wherever possible. Instead, use something more descriptive like `teacher_ID`. `ID` should always be fully capitalized. Table and column names should never be the same, if a table is named `teachers,` a column should never have the same name.
 
 ### Aliasing
 
@@ -131,4 +131,20 @@ SELECT first_name AS fn ## first_name is fn bc its the initials of the phrase an
   FROM students AS s1 ## students is s1, bc there are 2 tables that start with S.
 JOIN staff AS s2 ON s2.staffID = s1.staffID ## staff is s2.
 JOIN parents AS p ON p.parentID = s1.parentID; ## parents is p bc there is no other table that starts with p.
+```
+## Skeleton
+
+Queries should be structured to include:
+
+All table names in the select query should be on one line, along with the `FROM` keyword
+```mySQL
+SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID FROM teachers; ##good
+
+SELECT first_name AS fn,
+  last_name AS ln,
+  teacher_ID AS tID
+FROM teachers; ##bad
+
+SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID 
+FROM teachers; ##bad
 ```
