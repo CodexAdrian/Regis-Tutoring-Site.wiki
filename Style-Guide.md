@@ -114,6 +114,6 @@ $new-int = 3;
 ## Naming
 
 ### Tables
-All names in MySQL, whether they be table names or column names, should be in camelCase, with the first letter underscored. 
+All names in MySQL, whether they be table names or column names, should be in camelCase, with the first letter lowercase. 
 
-Tables should use short, plural, descriptive words to describe tables.
+Tables should use short, plural, descriptive words to describe tables. Single words are preferred over longer words. 
