@@ -132,7 +132,7 @@ SELECT first_name AS fn ## first_name is fn bc its the initials of the phrase an
 JOIN staff AS s2 ON s2.staffID = s1.staffID ## staff is s2.
 JOIN parents AS p ON p.parentID = s1.parentID; ## parents is p bc there is no other table that starts with p.
 ```
-## Skeleton
+## Formatting
 
 Queries should be structured to include:
 
@@ -152,4 +152,15 @@ SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID FROM teachers; ## ba
 
 SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID 
 FROM teachers as t; ## bad
+```
+
+Root keywords (`SELECT`, `FROM`, `WHERE`, etc.) should all be lined up on the first column
+
+```mySQL
+SELECT *
+FROM teachers as t
+WHERE t.first_name = 'Alfred'; ## good
+
+SELECT * FROM teachers as t
+WHERE t.first_name = 'Alfred'; ## bad
 ```
