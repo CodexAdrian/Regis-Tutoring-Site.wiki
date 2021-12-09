@@ -158,9 +158,9 @@ Root keywords (`SELECT`, `FROM`, `WHERE`, etc.) should all be lined up on the fi
 
 ```mySQL
 SELECT *
-FROM teachers as t
+FROM teachers AS t
 WHERE t.first_name = 'Alfred'; ## good
 
-SELECT * FROM teachers as t
+SELECT * FROM teachers AS t
 WHERE t.first_name = 'Alfred'; ## bad
 ```
