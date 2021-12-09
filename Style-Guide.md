@@ -24,9 +24,9 @@ $bool = false; //bad
 ```
 MySQL
 ```mySQL
-select * from table where id = 4; ##bad
+SELECT * FROM table WHERE id = 4; ## good
 
-SELECT * FROM table WHERE id = 4; ##good
+select * from table where id = 4; ## bad
 ```
 # PHP
 
