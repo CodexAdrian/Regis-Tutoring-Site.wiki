@@ -109,3 +109,11 @@ $INT = 3;
 $new-int = 3;
 // Naming does not follow camelCase conventions
 ```
+# MySQL
+
+## Naming
+
+### Tables
+All names in MySQL, whether they be table names or column names, should be in camelCase, with the first letter underscored. 
+
+Tables should use short, plural, descriptive words to describe tables.
