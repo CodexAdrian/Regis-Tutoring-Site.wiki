@@ -136,7 +136,7 @@ JOIN parents AS p ON p.parentID = s1.parentID; ## parents is p bc there is no ot
 
 Queries should be structured to include:
 
-All table names in the select query should be on separate lines (unless only 1 column is being grabbed, with the `FROM` keyword on its own line.
+All table names in the select query should be on separate lines (unless only 1 column is being read), with the `FROM` keyword on its own line.
 
 ```mySQL
 SELECT 
