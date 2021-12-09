@@ -138,13 +138,13 @@ Queries should be structured to include:
 
 All table names in the select query should be on one line, along with the `FROM` keyword
 ```mySQL
-SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID FROM teachers; ##good
+SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID FROM teachers;
 
 SELECT first_name AS fn,
   last_name AS ln,
   teacher_ID AS tID
-FROM teachers; ##bad
+FROM teachers;
 
 SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID 
-FROM teachers; ##bad
+FROM teachers;
 ```
