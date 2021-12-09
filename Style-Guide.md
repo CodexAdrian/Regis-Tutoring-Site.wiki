@@ -136,15 +136,20 @@ JOIN parents AS p ON p.parentID = s1.parentID; ## parents is p bc there is no ot
 
 Queries should be structured to include:
 
-All table names in the select query should be on one line, along with the `FROM` keyword
-```mySQL
-SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID FROM teachers;
+All table names in the select query should be on separate lines (unless only 1 column is being grabbed, with the `FROM` keyword on its own line.
 
-SELECT first_name AS fn,
+```mySQL
+SELECT 
+  first_name AS fn,
   last_name AS ln,
   teacher_ID AS tID
-FROM teachers;
+FROM teachers as t; ## good
+
+SELECT first_name as fn
+FROM teachers as t; ## good
+
+SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID FROM teachers; ## bad
 
 SELECT first_name AS fn, last_name AS ln, teacher_ID AS tID 
-FROM teachers;
+FROM teachers as t; ## bad
 ```
