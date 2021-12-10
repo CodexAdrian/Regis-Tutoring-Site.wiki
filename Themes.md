@@ -14,7 +14,7 @@ BB0E35
 ### Dark Theme
 darkModeFont
 ```
-FFFFF
+FFFFFF
 ```
 darkModeSubFont
 ```
