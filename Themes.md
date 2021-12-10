@@ -1,7 +1,16 @@
 ### Universal Colors
-* regisRed = `D61341`
-* selector = `DC6A6A`
-* regisDarkRed = `BB0E35`
+regisRed
+```
+D61341
+```
+selector
+```
+DC6A6A
+```
+regisDarkRed
+```
+BB0E35
+```
 ### Dark Theme
 darkModeFont
 ```
@@ -24,8 +33,23 @@ darkModeSubCard
 575271
 ```
 ### Light Theme
-* lightModeBg = `F9EDED`
-* lightModeCard = `EEDEDE`
-* lightModeFont = `2D1818`
-* lightModeSubFont = `714F4F`
-* lightSubCard = `EACACA`
+lightModeBg 
+```
+F9EDED
+```
+lightModeCard
+```
+EEDEDE
+```
+lightModeFont
+```
+2D1818
+```
+lightModeSubFont
+```
+714F4F
+```
+lightSubCard
+```
+EACACA
+```
