@@ -1,5 +1,5 @@
 Dark Theme:
-* lightModeBg = `F9EDED`
+* lightModeBg = `F9EDED` ![#00B0F0](https://placehold.it/150x40/00B0F0/FFFFFF?text=00B0F0)
 * darkModeFont = `FFFFF`
 * darkModeSubFont = `AEA8CE`
 * lightModeCard = `EEDEDE`
